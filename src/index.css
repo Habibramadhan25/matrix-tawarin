@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --neo-bg: #D4E7FE;
+  --neo-dark: #171717;
+  --neo-primary: #B8F04A;
+  --neo-secondary: #A5C7FF;
+  --neo-accent: #FF8A65;
+  --neo-highlight: #FFE36E;
+  --neo-danger: #FF6B6B;
+}
+
+body {
+  font-family: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #D4E7FE;
+  color: #171717;
+  overflow-x: hidden;
+}
+
+/* Neo-Brutalist Component Utilities */
+@layer components {
+  /* Hard Border */
+  .neo-border {
+    border: 3px solid #171717;
+  }
+  
+  .neo-border-sm {
+    border: 2px solid #171717;
+  }
+
+  /* Hard Shadows */
+  .neo-shadow {
+    box-shadow: 4px 4px 0px 0px #171717;
+  }
+
+  .neo-shadow-sm {
+    box-shadow: 2px 2px 0px 0px #171717;
+  }
+
+  .neo-shadow-lg {
+    box-shadow: 6px 6px 0px 0px #171717;
+  }
+
+  .neo-shadow-xl {
+    box-shadow: 8px 8px 0px 0px #171717;
+  }
+
+  /* Neo-Brutalist Buttons */
+  .neo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    border: 3px solid #171717;
+    box-shadow: 4px 4px 0px 0px #171717;
+    transition: all 0.1s ease;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 0.375rem;
+  }
+
+  .neo-btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px #171717;
+  }
+
+  .neo-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0px 0px #171717;
+  }
+
+  /* Neo-Brutalist Card */
+  .neo-card {
+    background-color: #FFFFFF;
+    border: 3px solid #171717;
+    box-shadow: 5px 5px 0px 0px #171717;
+    border-radius: 0.5rem;
+  }
+
+  /* Neo-Brutalist Input */
+  .neo-input {
+    background-color: #FFFFFF;
+    border: 3px solid #171717;
+    box-shadow: 3px 3px 0px 0px #171717;
+    color: #171717;
+    font-weight: 600;
+    border-radius: 0.375rem;
+    transition: all 0.15s ease;
+  }
+
+  .neo-input:focus {
+    outline: none;
+    box-shadow: 5px 5px 0px 0px #171717;
+    transform: translate(-1px, -1px);
+  }
+
+  /* Badge */
+  .neo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    font-weight: 800;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 2px solid #171717;
+    box-shadow: 2px 2px 0px 0px #171717;
+    border-radius: 0.25rem;
+  }
+}
+
+/* Custom scrollbar neo-brutalist */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #D4E7FE;
+  border-left: 2px solid #171717;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #171717;
+  border: 2px solid #D4E7FE;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF8A65;
+}
